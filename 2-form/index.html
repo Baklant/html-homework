@@ -4,35 +4,45 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Регистрация</title>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <form action="#">
         <div>
-            <h1>Регистрация</h1>
-            <p>Уже есть аккаунт? <a href="#">Войти</a></p>
+            <h1 class="dark-text">Регистрация</h1>
+            <p class="account-text">Уже есть аккаунт? <a href="#" class="login-link">Войти</a></p>
         </div>
-        <p>Моя компания</p>
+        <p class="company-name">Моя компания</p>
         <div>
+            <label for="first-name" class="field-label">Имя</label>
             <input 
             type="text" 
             id="first-name"
             name="first-name"
+            class="form-field"
             placeholder="Имя"
             required
             >
+        </div>
+        <div>
+                <label for="last-name" class="field-label">Фамилия</label>
             <input 
             type="text" 
             id="last-name"
             name="last-name"
+            class="form-field"
             placeholder="Фамилия"
             required
             >
         </div>
         <div>
+            <label for="email" class="field-label">E-mail</label>
             <input 
             type="email" 
             id="email"
             name="email"
+            class="form-field"
             placeholder="E-mail"
             required
             >
@@ -44,11 +54,10 @@
              name="terms" 
              id="terms"
              required>
-             <label for="terms">
-                Я прочитал и принимаю <a href="#">Условия использования</a>
+             <label for="terms" class="terms-text">
+                Я прочитал и принимаю <a href="#" class="terms-link">Условия использования</a>
              </label>
         </div>
-
     </form>
 </body>
 </html>
