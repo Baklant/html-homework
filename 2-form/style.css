@@ -14,10 +14,13 @@ form {
     font-family: "Open Sans", sans-serif;
 }
 .form-field {
-    color: #999999;
+    color: #333333;
     background-color: #F5F5F5;
     font-size: 16px;
     font-family: "Open Sans", sans-serif;
+}
+.form-field::placeholder {
+    color: #999999;
 }
 button {
     color: #FFFFFF;
